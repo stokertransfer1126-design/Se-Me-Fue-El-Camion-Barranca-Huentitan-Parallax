@@ -1,0 +1,35 @@
+{
+  "id": "barranca_huentitan_parallax",
+  "canvas": { "width": 2816, "height": 1584, "aspectRatio": "16:9" },
+  "layers": [
+    {
+      "id": "sky",
+      "src": "01_cielo_mirador.png",
+      "depth": 0.08,
+      "scrollX": 0.08,
+      "scrollY": 0.02,
+      "repeatX": true,
+      "opaque": true
+    },
+    {
+      "id": "canyonWalls",
+      "src": "03_paredes_barranca.png",
+      "depth": 0.42,
+      "scrollX": 0.42,
+      "scrollY": 0.10,
+      "repeatX": true,
+      "opaque": false
+    },
+    {
+      "id": "foregroundRiver",
+      "src": "05_primer_plano_cauce.png",
+      "depth": 0.82,
+      "scrollX": 0.82,
+      "scrollY": 0.18,
+      "repeatX": true,
+      "opaque": false
+    }
+  ],
+  "recommendedOrder": ["sky", "canyonWalls", "foregroundRiver"],
+  "notes": "Capas generadas para barranca_huentitan. Las capas intermedias de vegetación y lianas pueden añadirse después sin cambiar este orden."
+}
